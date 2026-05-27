@@ -1,0 +1,15 @@
+cREATE table if not EXISTS cliente(
+  	id INTEGER PRIMARY KEY AUTOINCREMENT,
+  	nome TEXT NOT NULL,
+  	telefone TEXT NOT NULL,
+  	cpf TEXT NOT NULL UNIQUE
+  );
+ 
+  INSERT INTO cliente (nome, telefone, cpf)
+  VALUES
+  ('DAVID', '4599999994', '000.000.000-65'),
+  ('MATEUS', '4567676767', '676.676.676.66'),
+  ('HENRIQUE', '4542424242', '626.626.626.62'),
+  ('LUIS', '454242424242', '424.424.424.42');
+  
+  SELECT * FROM cliente;
